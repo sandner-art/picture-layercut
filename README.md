@@ -123,4 +123,4 @@ They need no models and take a few seconds.
 
 Daniel Sandner ([sandner-art](https://github.com/sandner-art)), ORCID [0000-0002-1041-814X](https://orcid.org/0000-0002-1041-814X). To cite this tool, see [CITATION.cff](CITATION.cff).
 
-Copyright 2027 Daniel Sandner. A license for the code has not been chosen yet. The example pictures are not covered by it.
+Copyright 2027 Daniel Sandner. The code is under the [Apache License 2.0](LICENSE). If you pass it on, keep the [NOTICE](NOTICE) file with it. The example pictures in `docs/` are not covered by this license, and the models have [their own](#models-and-their-licenses).
