@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Picture Layercut"
+abstract: >-
+  Removes the background of a picture and splits smoke, flame, sheer fabric
+  and the ground shadow into separate transparent layers.
+authors:
+  - given-names: Daniel
+    family-names: Sandner
+    orcid: "https://orcid.org/0000-0002-1041-814X"
+version: 0.1.0
+repository-code: "https://github.com/sandner-art/picture-layercut"
+keywords:
+  - background removal
+  - image matting
+  - layer decomposition
+  - transparency
+  - shadow
+  - smoke
