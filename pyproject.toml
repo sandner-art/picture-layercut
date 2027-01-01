@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "picture-layercut"
+version = "0.1.0"
+description = "Removes the background of a picture and splits smoke, flame, sheer fabric and ground shadow into transparent layers."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Daniel Sandner" }]
+keywords = ["background removal", "matting", "layers", "transparency"]
+dependencies = [
+  "einops",
+  "kornia",
+  "numpy",
+  "opencv-python-headless",
+  "pillow",
+  "safetensors",
+  "timm",
+  "torch",
+  "torchvision",
+  "transformers>=5",
+]
+
+[project.urls]
+Repository = "https://github.com/sandner-art/picture-layercut"
+Author = "https://orcid.org/0000-0002-1041-814X"
+
+[project.scripts]
+layercut = "picture_layercut.cli:main"
+
+[tool.setuptools]
+packages = ["picture_layercut"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 150
